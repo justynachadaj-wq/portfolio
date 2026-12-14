@@ -1,150 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Portfolio</title>
-
+    <meta name="description" content="Portfolio of Justyna Chadaj, an art and design student specializing in illustration and 3D design.">
+    <title>Justyna Chadaj | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
-<body id="top">
-
-    <!-- HEADER -->
-
-    <header>
-        <h1>My Portfolio</h1>
+<body id="top" class="page-with-footer">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Justyna Chadaj home">Justyna Chadaj</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+            <a class="active" href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="skills.html">Skills</a>
+            <a href="contact.html">Contact</a>
+        </nav>
     </header>
 
-    <!-- NAVIGATION -->
-
-    <nav>
-        <a href="#about">About me</a>
-        <a href="#models">3d models</a>
-        <a href="#drawings">Drawings</a>
-        <a href="#photos">Photos</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
     <main>
-
-        <!-- ABOUT ME -->
-
-        <section id="about">
-
-            <h2>About me</h2>
-
-            <div class="about-content">
-
-                <div class="about-text">
-                    <p>
-                        Hello! My name is [Your Name].
-                        I am a creative person who loves art,
-                        photography and 3D modelling.
-                        I enjoy creating new things and
-                        expressing myself through art.
-                        Welcome to my portfolio!
-                    </p>
-                </div class="about-photo">
-
-                
-                <img src="1.jpg" alt="About me" class="about-photo">
-
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Art &amp; Design Student</p>
+                <h1>Creating visual stories with colour, shape and imagination.</h1>
+                <p>I explore illustration, photography and 3D design through personal projects and coursework.</p>
+                <a class="button" href="portfolio.html">View my work</a>
             </div>
-
-        </section>
-
-
-        <!-- 3D MODELS -->
-
-        <section id="models">
-
-            <h2>3d models</h2>
-
-            <div class="gallery">
-
-                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe" alt="3D model 1">
-                <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4" alt="3D model 2">
-                <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679" alt="3D model 3">
-
-                <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee" alt="3D model 4">
-                <img src="https://images.unsplash.com/photo-1618556450994-a6a128ef0d9d" alt="3D model 5">
-                <img src="https://images.unsplash.com/photo-1635372722656-389f87a941b7" alt="3D model 6">
-
-                <img src="https://images.unsplash.com/photo-1618172193763-c511deb635ca" alt="3D model 7">
-                <img src="https://images.unsplash.com/photo-1633167606207-d840b5070fc2" alt="3D model 8">
-                <img src="https://images.unsplash.com/photo-1617791160505-6f00504e3519" alt="3D model 9">
-
-            </div>
-
-        </section>
-
-
-        <!-- DRAWINGS -->
-
-        <section id="drawings">
-
-            <h2>Drawings</h2>
-
-            <div class="gallery">
-
-                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f" alt="Drawing 1">
-                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0" alt="Drawing 2">
-                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a" alt="Drawing 3">
-
-                <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b" alt="Drawing 4">
-                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f" alt="Drawing 5">
-                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0" alt="Drawing 6">
-
-            </div>
-
-        </section>
-
-
-        <!-- PHOTOS -->
-
-        <section id="photos">
-
-            <h2>Photos</h2>
-
-            <div class="gallery">
-
-                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Photo 1">
-                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8" alt="Photo 2">
-                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Photo 3">
-
-                <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e" alt="Photo 4">
-                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946" alt="Photo 5">
-                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Photo 6">
-
-            </div>
-
+            <img class="hero-image" src="1.jpg" alt="Justyna sitting outside with a dog">
         </section>
 
     </main>
 
-
-    <!-- CONTACT -->
-
-    <footer id="contact">
-
-        <h2>Contact</h2>
-
-        <a href="#top" class="back-button">
-            back to start ↑
-        </a>
-
-        <div class="contact-info">
-
-            <p>Phone: +48 123 456 789</p>
-            <p>Email: your.email@gmail.com</p>
-            <p>Instagram: @yourname</p>
-
-        </div>
-
+    <footer class="site-footer">
+        <p>&copy; <span class="current-year">2026</span> Justyna Chadaj</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
