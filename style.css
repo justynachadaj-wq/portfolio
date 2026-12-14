@@ -1,321 +1,270 @@
+/* Makes padding and borders part of the element size. */
 * {
     box-sizing: border-box;
 }
 
+/* Basic page settings. */
 body {
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, sans-serif;
-    color: #222222;
+    color: #222;
     background: #f8edf2;
 }
 
-.page-with-footer {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-
-.page-with-footer main {
+/* Lets the footer stay at the bottom of the page. */
+main {
     flex: 1;
 }
 
+/* Keeps images inside their boxes. */
 img {
     max-width: 100%;
 }
 
+/* Makes links use the same text colour. */
 a {
-    color: #222222;
+    color: #222;
 }
 
-.site-header {
+/* Main page heading style. */
+h1 {
+    margin: 8px 0;
+    font-size: 38px;
+}
+
+/* Header area. */
+header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 14px 5%;
     background: #f2b9ca;
-    border-bottom: 2px solid #222222;
+    border-bottom: 2px solid #222;
 }
 
-.brand {
+/* Name at the left of the header. */
+.logo {
     font-size: 20px;
     font-weight: bold;
     text-decoration: none;
 }
 
-.menu-toggle {
+/* Menu button for small screens. */
+.menu {
     padding: 6px 10px;
     background: #fff9fb;
-    border: 1px solid #222222;
+    border: 1px solid #222;
 }
 
-.main-nav {
+/* Navigation is hidden on small screens. */
+nav {
     display: none;
 }
 
-.main-nav.open {
+/* JavaScript adds this class to open the mobile menu. */
+nav.show {
     display: block;
     position: absolute;
     top: 54px;
     left: 0;
     width: 100%;
-    background: #f2b9ca;
-    border-bottom: 2px solid #222222;
     padding: 10px 5%;
+    background: #f2b9ca;
+    border-bottom: 2px solid #222;
 }
 
-.main-nav a {
+/* Navigation link style. */
+nav a {
     display: block;
     padding: 6px;
     text-decoration: none;
 }
 
-.main-nav a.active,
-.main-nav a:hover {
-    background: #f2b9ca;
-}
-
-.hero,
-.section,
-.page-heading,
-.about-layout,
-.skills-layout,
-.contact-layout {
+/* Main content width. */
+main section {
     width: 90%;
     max-width: 1000px;
     margin: 0 auto;
+    padding-bottom: 40px;
 }
 
-.hero {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding: 40px 0;
+/* Space above a page title. */
+.title {
+    padding-top: 35px;
+    padding-bottom: 20px;
 }
 
-.hero h1,
-.page-heading h1 {
-    margin: 8px 0;
-    font-size: 38px;
-}
-
-.eyebrow {
+/* Small text above a main heading. */
+.tag {
     color: #557064;
     font-weight: bold;
 }
 
-.hero-image,
-.about-image {
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-    border: 2px solid #222222;
+/* Home page intro layout. */
+.intro {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 40px;
 }
 
+/* Portrait photo style. */
+.photo {
+    width: 100%;
+    height: 320px;
+    border: 2px solid #222;
+    object-fit: cover;
+}
+
+/* Pink call-to-action button. */
 .button {
     display: inline-block;
     margin-top: 10px;
     padding: 8px 14px;
     background: #f2b9ca;
-    border: 2px solid #222222;
+    border: 2px solid #222;
     text-decoration: none;
 }
 
-.button:hover {
-    background: #f7cfdd;
+/* About page layout. */
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
-.section {
-    padding: 30px 0 50px;
+/* Box style used by cards and gallery items. */
+.card,
+.pic {
+    padding: 15px;
+    background: #fff9fb;
+    border: 2px solid #222;
 }
 
-.featured-grid,
-.portfolio-grid,
-.skills-layout {
+/* Card heading style. */
+.card h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+/* One-column layout for small screens. */
+.gallery,
+.skills,
+.contact {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
 }
 
-.project-card,
-.portfolio-item,
-.skill-card,
-.presentation-card {
-    background: #fff9fb;
-    border: 2px solid #222222;
+/* Portfolio picture button. */
+.pic {
+    text-align: left;
 }
 
-.project-card,
-.skill-card,
-.portfolio-item {
-    padding: 10px;
-}
-
-.presentation-card {
-    padding: 18px;
-}
-
-.presentation-card p {
-    margin: 8px 0;
-}
-
-.project-card img,
-.portfolio-item img {
+/* Picture inside a portfolio button. */
+.pic img {
     width: 100%;
     height: 230px;
     object-fit: cover;
 }
 
-.project-card h3 {
-    margin: 8px 0 0;
-}
-
-.project-card p {
-    margin: 0;
-}
-
-.page-heading {
-    padding: 35px 0 20px;
-}
-
-.about-layout,
-.contact-layout {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding-bottom: 50px;
-}
-
-.about-copy ul,
-.skill-card ul {
-    padding-left: 20px;
-}
-
-.contact-details {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 16px;
-    width: 100%;
-}
-
-.contact-card {
-    padding: 18px;
-    background: #fff9fb;
-    border: 2px solid #222222;
-}
-
-.contact-card h2 {
-    margin: 0 0 10px;
-    font-size: 20px;
-}
-
-.contact-card a {
-    overflow-wrap: anywhere;
-}
-
-.portfolio-item {
-    width: 100%;
-    text-align: left;
-}
-
-.portfolio-item span {
+/* Title under a portfolio picture. */
+.pic span {
     display: block;
     margin-top: 8px;
 }
 
-.portfolio-item small {
+/* Project category under a title. */
+.pic small {
     display: block;
-    color: #555555;
+    color: #555;
 }
 
-.lightbox {
+/* Pop-up box style. */
+.popup {
     width: 90%;
-    background: #fff9fb;
-    border: 2px solid #222222;
     padding: 10px;
+    background: #fff9fb;
+    border: 2px solid #222;
 }
 
-.lightbox img {
+/* Large picture inside the pop-up. */
+.popup img {
     width: 100%;
     max-height: 70vh;
     object-fit: contain;
 }
 
-.lightbox-close {
+/* Close button in the pop-up. */
+.close {
     float: right;
-    border: 1px solid #222222;
     background: #f2b9ca;
+    border: 1px solid #222;
 }
 
-.site-footer {
+/* Footer at the bottom of the page. */
+footer {
     display: flex;
     justify-content: space-between;
     padding: 20px 5%;
     background: #f2b9ca;
-    border-top: 2px solid #222222;
+    border-top: 2px solid #222;
 }
 
+/* Layout for screens wider than 768 pixels. */
 @media (min-width: 768px) {
-    .menu-toggle {
+    .menu {
         display: none;
     }
 
-    .main-nav,
-    .main-nav.open {
+    nav,
+    nav.show {
         display: flex;
         position: static;
         width: auto;
-        border: 0;
         padding: 0;
+        border: 0;
     }
 
-    .main-nav a {
+    nav a {
         display: inline;
     }
 
-    .hero {
-        flex-direction: row;
-        align-items: center;
-    }
-
-    .hero-copy,
-    .hero-image {
-        width: 50%;
-    }
-
-    .hero-image {
-        height: 420px;
-    }
-
-    .hero h1,
-    .page-heading h1 {
+    h1 {
         font-size: 52px;
     }
 
-    .featured-grid,
-    .portfolio-grid,
-    .skills-layout {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .about-layout,
-    .contact-layout {
+    .intro,
+    .about {
         flex-direction: row;
     }
 
-    .about-image,
-    .about-copy {
+    .intro {
+        align-items: center;
+    }
+
+    .text,
+    .photo,
+    .about .card {
         width: 50%;
     }
 
-    .contact-details {
+    .photo {
+        height: 420px;
+    }
+
+    .gallery {
         grid-template-columns: repeat(3, 1fr);
     }
-}
 
-@media (min-width: 1024px) {
-    .featured-grid,
-    .portfolio-grid,
-    .skills-layout {
+    .skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact {
         grid-template-columns: repeat(3, 1fr);
     }
 }

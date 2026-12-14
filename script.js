@@ -1,36 +1,31 @@
-var menuButton = document.querySelector(".menu-toggle");
-var nav = document.querySelector(".main-nav");
+// JavaScript feature 1: open and close the mobile menu.
+var button = document.querySelector(".menu");
+var nav = document.querySelector("nav");
 
-menuButton.addEventListener("click", function () {
-    var menuIsOpen = nav.classList.toggle("open");
-    menuButton.setAttribute("aria-expanded", menuIsOpen);
+button.addEventListener("click", function () {
+    nav.classList.toggle("show");
 });
 
-var currentYear = document.querySelector(".current-year");
+// JavaScript feature 2: open the portfolio popup with a clicked picture.
+var popup = document.querySelector(".popup");
 
-if (currentYear) {
-    currentYear.textContent = new Date().getFullYear();
-}
+if (popup) {
+    var pics = document.querySelectorAll(".pic");
+    var bigImg = popup.querySelector("img");
+    var caption = popup.querySelector("p");
 
-var items = document.querySelectorAll(".portfolio-item");
-
-var lightbox = document.querySelector(".lightbox");
-
-if (lightbox) {
-    var lightboxImage = lightbox.querySelector("img");
-    var lightboxTitle = lightbox.querySelector("p");
-
-    items.forEach(function (item) {
-        item.addEventListener("click", function () {
-            lightboxImage.src = item.dataset.full;
-            lightboxImage.alt = item.querySelector("img").alt;
-            lightboxTitle.textContent = item.dataset.title;
-            lightbox.showModal();
+    pics.forEach(function (pic) {
+        pic.addEventListener("click", function () {
+            bigImg.src = pic.querySelector("img").src;
+            caption.textContent = pic.querySelector("strong").textContent;
+            popup.showModal();
         });
     });
-
-    lightbox.querySelector(".lightbox-close").addEventListener("click", function () {
-        lightbox.close();
-    });
 }
 
+// JavaScript feature 3: show the current year in the footer.
+var year = document.querySelector(".year");
+
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
